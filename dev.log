@@ -1,0 +1,17 @@
+
+> fahad-riaz-portfolio@1.0.0 dev
+> next dev -p 3210
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3210
+
+ ✓ Starting...
+ ✓ Ready in 4.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 14.3s (1255 modules)
+ GET / 200 in 139ms
+ GET / 200 in 148ms
+ GET / 200 in 102ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1494ms (1231 modules)
+ GET /resume.pdf 404 in 1986ms

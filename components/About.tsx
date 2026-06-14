@@ -1,0 +1,69 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { profile } from "@/lib/data";
+import { Reveal } from "./Reveal";
+import { ArrowUpRight } from "./icons";
+
+const focusAreas = [
+  "Full-stack product development",
+  "Real-time systems and broadcasts",
+  "AI-powered mobile applications",
+  "Clean architecture and REST APIs",
+];
+
+export function About() {
+  return (
+    <section id="about" className="relative overflow-hidden py-24 md:py-32">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[360px] bg-[radial-gradient(ellipse_55%_70%_at_18%_0%,rgba(200,241,78,0.08),transparent_68%)]"
+      />
+      <div className="shell">
+        <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
+          <div>
+            <Reveal>
+              <div className="flex items-center gap-3">
+                <span className="eyebrow">About</span>
+                <span className="h-px w-8 bg-line" />
+                <span className="eyebrow !text-faint">CV aligned</span>
+              </div>
+            </Reveal>
+            <Reveal delay={0.06}>
+              <h2 className="mt-5 font-display text-4xl font-bold leading-[1.04] tracking-tightest text-ink sm:text-5xl md:text-[3.4rem]">
+                A full-stack builder focused on shipping working products.
+              </h2>
+            </Reveal>
+          </div>
+
+          <Reveal delay={0.12}>
+            <div className="rounded-4xl border border-line bg-card/75 p-6 shadow-[0_24px_90px_-60px_rgba(200,241,78,0.55)] backdrop-blur-sm md:p-8">
+              <p className="text-pretty text-base leading-relaxed text-muted md:text-lg">
+                {profile.about}
+              </p>
+              <div className="mt-7 grid gap-3 sm:grid-cols-2">
+                {focusAreas.map((area, index) => (
+                  <motion.div
+                    key={area}
+                    initial={{ opacity: 0, y: 16 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: "-80px" }}
+                    transition={{
+                      duration: 0.5,
+                      delay: 0.08 + index * 0.05,
+                      ease: [0.22, 1, 0.36, 1],
+                    }}
+                    className="group flex items-center justify-between gap-4 rounded-2xl border border-line bg-bg/55 px-4 py-3 transition-colors duration-300 hover:border-accent/40 hover:bg-white/[0.035]"
+                  >
+                    <span className="text-sm font-medium text-ink">{area}</span>
+                    <ArrowUpRight className="h-4 w-4 flex-none text-faint transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </div>
+    </section>
+  );
+}
