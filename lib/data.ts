@@ -105,7 +105,7 @@ export const socials: Social[] = [
 ];
 
 export const stats: Stat[] = [
-  { kind: "count", to: 3, suffix: "+", label: "Full-stack projects" },
+  { kind: "count", to: 7, suffix: "+", label: "Full-stack projects" },
   { kind: "text", big: "Web + Mobile", label: "Product focus" },
   { kind: "text", big: "Real-time", label: "Systems experience" },
 ];
