@@ -41,15 +41,7 @@ export function Education() {
           </div>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
-          <div className="rounded-2xl border border-line bg-bg/60 p-4">
-            <div className="font-display text-3xl font-bold tracking-tightest text-accent md:text-4xl">
-              {education.cgpa}
-            </div>
-            <div className="mt-1 font-mono text-xs uppercase tracking-[0.16em] text-muted">
-              CGPA / {education.rank}
-            </div>
-          </div>
+        <div className="grid gap-3">
           <div className="rounded-2xl border border-line bg-bg/60 p-4">
             <p className="font-mono text-xs uppercase tracking-[0.16em] text-faint">
               Languages

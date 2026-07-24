@@ -6,10 +6,10 @@ import { Reveal } from "./Reveal";
 import { ArrowUpRight } from "./icons";
 
 const focusAreas = [
-  "Full-stack product development",
-  "Real-time systems and broadcasts",
-  "AI-powered mobile applications",
-  "Clean architecture and REST APIs",
+  "Full-stack web & mobile product development",
+  "AI voice agents & workflow automation (n8n, Claude/Gemini APIs)",
+  "Cross-platform apps with React Native & Flutter",
+  "REST APIs, cloud deployment & scalable backend architecture",
 ];
 
 export function About() {
@@ -38,9 +38,11 @@ export function About() {
 
           <Reveal delay={0.12}>
             <div className="rounded-4xl border border-line bg-card/75 p-6 shadow-[0_24px_90px_-60px_rgba(200,241,78,0.55)] backdrop-blur-sm md:p-8">
-              <p className="text-pretty text-base leading-relaxed text-muted md:text-lg">
-                {profile.about}
-              </p>
+              <div className="space-y-4 text-pretty text-base leading-relaxed text-muted md:text-lg">
+                {profile.about.split("\n\n").map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
               <div className="mt-7 grid gap-3 sm:grid-cols-2">
                 {focusAreas.map((area, index) => (
                   <motion.div

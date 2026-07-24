@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import type { MouseEvent } from "react";
 import type { Project } from "@/lib/data";
 import { ArrowUpRight } from "./icons";
@@ -29,6 +30,18 @@ export function ProjectCard({ project, index, featured = false }: Props) {
             "radial-gradient(420px circle at var(--mx,50%) var(--my,0%), rgba(200,241,78,0.08), transparent 60%)",
         }}
       />
+
+      {project.image && (
+        <div className="relative -mx-6 -mt-6 mb-2 overflow-hidden rounded-t-3xl border-b border-line md:-mx-7 md:-mt-7 lg:-mx-9 lg:-mt-9">
+          <Image
+            src={project.image}
+            alt={`${project.title} preview`}
+            width={1600}
+            height={900}
+            className="aspect-video w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+          />
+        </div>
+      )}
 
       <div className="relative flex items-start justify-between gap-4">
         <div className="flex flex-wrap items-center gap-2">

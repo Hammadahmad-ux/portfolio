@@ -10,8 +10,8 @@ export function Experience() {
         <SectionHeading
           index="02"
           eyebrow="Experience"
-          title="Academic engineering work with real product constraints."
-          description="Full-stack web and mobile development across sprint-based academic projects, with backend ownership, code reviews, and pair debugging."
+          title="Full-stack delivery for real clients, end to end."
+          description="Building web apps, mobile apps, and AI-powered automation systems for small and mid-sized businesses, from requirements through deployment and support."
         />
 
         <div className="mt-14">

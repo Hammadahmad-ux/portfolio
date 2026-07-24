@@ -75,9 +75,9 @@ export function Hero() {
 
             <motion.p
               variants={rise}
-              className="mt-7 max-w-4xl text-balance font-display text-xl font-medium leading-snug tracking-normal text-muted sm:text-2xl lg:whitespace-nowrap"
+              className="mt-7 max-w-4xl text-balance font-display text-xl font-medium leading-snug tracking-normal text-muted sm:text-2xl"
             >
-              Building AI-powered apps, real-time systems, and modern digital products.
+              Building web apps, mobile apps, and AI-powered automation systems that turn ideas into working products.
             </motion.p>
 
             <motion.div

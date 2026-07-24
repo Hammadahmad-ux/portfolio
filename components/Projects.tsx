@@ -1,4 +1,4 @@
-import { projects } from "@/lib/data";
+import { clientProjects, projects } from "@/lib/data";
 import { ProjectCard } from "./ProjectCard";
 import { SectionHeading } from "./SectionHeading";
 
@@ -10,15 +10,29 @@ export function Projects() {
           index="01"
           eyebrow="Selected Work"
           title="Products, pipelines, and platforms built across the stack."
-          description="A focused set of full-stack projects covering AI-powered mobile apps, real-time esports systems, and Django e-commerce development."
+          description="Client work delivered end-to-end for real businesses, alongside academic and personal projects covering AI-powered apps, real-time systems, and e-commerce development."
         />
 
-        <div className="mt-14 grid gap-5 lg:grid-cols-2">
-          {projects.map((project, i) => (
-            <div key={project.title} className={i === 0 ? "lg:col-span-2" : ""}>
-              <ProjectCard project={project} index={i} featured={i === 0} />
-            </div>
-          ))}
+        <div className="mt-14">
+          <p className="eyebrow !text-faint">Client / Freelance Work</p>
+          <div className="mt-6 grid gap-5 lg:grid-cols-2">
+            {clientProjects.map((project, i) => (
+              <div key={project.title} className={i === 0 ? "lg:col-span-2" : ""}>
+                <ProjectCard project={project} index={i} featured={i === 0} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20">
+          <p className="eyebrow !text-faint">Academic / Personal Projects</p>
+          <div className="mt-6 grid gap-5 lg:grid-cols-2">
+            {projects.map((project, i) => (
+              <div key={project.title}>
+                <ProjectCard project={project} index={i} />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

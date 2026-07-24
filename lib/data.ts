@@ -21,6 +21,7 @@ export type Project = {
   title: string;
   year: string;
   href?: string;
+  image?: string;
   description: string;
   stack: string[];
   highlights: string[];
@@ -40,8 +41,6 @@ export type Education = {
   campus: string;
   degree: string;
   period: string;
-  cgpa: string;
-  rank: string;
   detail: string;
   coursework: string[];
 };
@@ -54,14 +53,14 @@ export type SkillCategory = {
 export const profile = {
   name: "Hammad Ahmad",
   firstName: "Hammad",
-  title: "Full Stack Developer",
+  title: "Full-Stack Developer & AI Automation Builder",
   tagline:
-    "I build full-stack web, mobile, and real-time systems that turn ideas into working products.",
+    "Building web apps, mobile apps, and AI-powered automation systems that turn ideas into working products.",
   summary:
-    "Motivated Full Stack Developer skilled in Python, Django, Node.js, JavaScript, React.js, Flutter, Firebase, and full-stack product development. Experienced in building real-time systems, e-commerce platforms, AI-powered apps, responsive UIs, REST APIs, databases, and clean architecture projects. Currently seeking a software engineering internship.",
+    "Full-Stack Developer with 3+ years of experience helping startups, businesses, and entrepreneurs turn ideas into working digital products. Specializes in web applications, cross-platform mobile apps, and AI-powered automation systems that are fast, reliable, and built to scale.",
   about:
-    "I am a BS Computer Science student at COMSATS University Islamabad, Sahiwal Campus. I build full-stack applications using Django, Node.js, React.js, Flutter, Firebase, and clean architecture. My work includes AI-powered nutrition apps, real-time esports data systems, and e-commerce platforms.",
-  location: "Pakpattan, Pakistan",
+    "I'm a Full-Stack Developer with 3+ years of experience helping startups, businesses, and entrepreneurs turn ideas into working digital products. I specialize in web applications, cross-platform mobile apps, and AI-powered automation systems that are fast, reliable, and built to scale.\n\nMy core stack includes Next.js & React.js, Flutter (iOS & Android), Node.js & Express, Firebase & Supabase, and workflow automation with n8n. I also build AI voice agents and automation systems using the Claude and Gemini APIs — including voice agents that handle bookings and calls, and workflows that take repetitive work off a team's plate entirely.\n\nFrom concept to deployment, I focus on shipping products that actually work — not half-finished demos.",
+  location: "Sahiwal District, Punjab, Pakistan",
   email: "hammadahmadd543@gmail.com",
   phoneDisplay: "+92 306 4233117",
   phoneHref: "+923064233117",
@@ -111,11 +110,80 @@ export const stats: Stat[] = [
   { kind: "text", big: "Real-time", label: "Systems experience" },
 ];
 
+export const clientProjects: Project[] = [
+  {
+    title: "Tourch - Reliable Rides (Ride-Hailing Platform)",
+    year: "2026",
+    href: "https://tourchgo.com/",
+    image: "/portfolio-images/tourchgo-ride-sharing.png",
+    description:
+      "Developed this scalable ride-hailing platform for a USA-based client, delivering a seamless experience for instant bookings, scheduled rides, and rider rewards. Deployed using Docker, Redis, and Google Cloud (GCP) for high performance and scalability, with Stripe integrated for secure cashless payments — a reliable, production-ready transportation solution. Live on the App Store & Google Play — US market (Houston & Dallas). Built for the US market — open the site with a US VPN for the best experience.",
+    stack: ["React Native", "NestJS", "Docker", "Redis", "Google Cloud", "Stripe"],
+    highlights: [
+      "Rider, driver, and admin apps",
+      "Live driver tracking and in-app chat",
+      "Cashless payments via Stripe",
+      "Safety Center with trip PIN and emergency contacts",
+      "Docker + Redis + GCP deployment",
+      "Live on App Store & Google Play (Houston & Dallas)",
+      "Built for the US market — use a US VPN to open the site",
+    ],
+  },
+  {
+    title: "SSP Statify - Real-Time Esports Data Pipeline & Broadcast Engine",
+    year: "2025 - Present",
+    href: "https://sspstatify.com/",
+    image: "/portfolio-images/ssp-statify-esports-pipeline.png",
+    description:
+      "Real-time esports data pipeline and broadcast engine that ingests, processes, and streams live match data with minimal latency. Leverages Apache Kafka, Redis, PostgreSQL, and WebSockets to deliver scalable, fault-tolerant processing and real-time analytics — live match dashboards, standings, and OBS-ready broadcast overlays used in production esports streams.",
+    stack: ["Node.js", "Apache Kafka", "Redis", "PostgreSQL", "WebSocket", "OBS"],
+    highlights: [
+      "Live match data pipeline",
+      "Kafka-backed real-time processing",
+      "Fault-tolerant, scalable architecture",
+      "Automated standings and MVP system",
+      "OBS broadcast overlay integration",
+      "Used in production esports streams",
+    ],
+  },
+  {
+    title: "Lockabea - Next.js E-Commerce Store",
+    year: "2025",
+    href: "https://lockabea.com/",
+    image: "/portfolio-images/lockabea-ecommerce.png",
+    description:
+      "High-performance e-commerce store built for a Canadian client using Next.js. Includes Stripe (US & Canada) and Klarna payment integrations, a custom promo code system, and a secure admin dashboard protected with Google 2FA — plus real-time traffic monitoring and detailed sales analytics.",
+    stack: ["Next.js", "Stripe", "Klarna", "Google 2FA", "Analytics"],
+    highlights: [
+      "Stripe (US & Canada) and Klarna checkout",
+      "Custom promo code system",
+      "Admin dashboard with Google 2FA",
+      "Real-time traffic monitoring",
+      "Sales analytics dashboard",
+    ],
+  },
+  {
+    title: "Cricket Analytics SaaS Platform",
+    year: "2025",
+    image: "/portfolio-images/cricket-analytics-saas.png",
+    description:
+      "Cricket analytics SaaS platform for a Pakistani client, transforming ball-by-ball match data and video feeds into actionable insights. Delivers detailed player, team, venue, and head-to-head analysis to help analysts evaluate performance across every phase of the game, with a secure role-based admin dashboard.",
+    stack: ["Data Analytics", "SaaS", "Role-based Auth"],
+    highlights: [
+      "Ball-by-ball match data processing",
+      "Player, team, and venue analytics",
+      "Head-to-head performance analysis",
+      "Role-based admin dashboard",
+    ],
+  },
+];
+
 export const projects: Project[] = [
   {
     title: "NutriPak - AI-Powered Nutrition & Diet Platform",
     year: "2026",
     href: "https://github.com/Hammadahmad-ux/nutripak",
+    image: "/portfolio-images/nutripak-nutrition-app.png",
     description:
       "Cross-platform nutrition app with meal logging, progress analytics, AI diet plan generation, and a unique health-concern engine that maps user health concerns to micronutrient deficiencies and suggests local Pakistani foods.",
     stack: ["Flutter", "Firebase", "Node.js", "TypeScript", "Gemini API"],
@@ -129,25 +197,10 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "SSP Statify - Real-Time Esports Data Pipeline & Broadcast Engine",
-    year: "2025 - Present",
-    href: "https://github.com/Hammadahmad-ux/Real-time-Esoorts-data-pipeline-Broadcast-Engine",
-    description:
-      "Real-time PUBG tournament platform that processes live match data and pushes stats, rankings, and OBS-ready overlays to live broadcasts.",
-    stack: ["Node.js", "Express.js", "WebSocket", "Electron", "OBS"],
-    highlights: [
-      "Live match data pipeline",
-      "WebSocket-based real-time updates",
-      "Tournament server",
-      "Automated standings and MVP system",
-      "OBS broadcast overlay integration",
-      "Used in production esports streams",
-    ],
-  },
-  {
     title: "Apple Clone - Django E-Commerce Web Application",
-    year: "2025",
+    year: "2024",
     href: "https://github.com/Hammadahmad-ux/Apple-clone-django-project",
+    image: "/portfolio-images/apple-clone-ecommerce.png",
     description:
       "Full-stack Apple-inspired e-commerce web app with product catalogue, search, cart, checkout, order history, reviews, authentication, and Django admin backend.",
     stack: ["Django", "Python", "JavaScript", "SQLite"],
@@ -164,16 +217,20 @@ export const projects: Project[] = [
 
 export const experience: Experience[] = [
   {
-    company: "Academic Team Projects",
-    role: "Project Engineer",
-    type: "Academic Role",
-    period: "2024 - 2026",
+    company: "SadaWorks",
+    role: "Full-Stack Developer & AI Automation Builder",
+    type: "Professional Role",
+    period: "Mar 2024 - Present",
     description:
-      "Built full-stack web and mobile applications using Django, Node.js, React, and Flutter across multiple team projects.",
+      "Full-Stack Developer & AI Automation Specialist, building web apps, mobile apps, and AI-powered automation solutions for small and mid-sized businesses.",
     bullets: [
-      "Led backend development across sprint-based academic projects.",
-      "Worked in Agile cycles with code reviews and pair debugging.",
-      "Built REST API, database, frontend, and mobile app features across 3+ projects.",
+      "Shipped Tourch - Reliable Rides, a full ride-hailing platform (rider app, driver app, admin console, backend) live on the App Store and Google Play for the US market (Houston & Dallas), built end-to-end in 1.5 months.",
+      "Built native iOS and Android apps using React Native, with a NestJS backend, real-time tracking, in-app chat, cashless payments, and a built-in Safety Center.",
+      "Developed AI-powered voice receptionist systems for service-based businesses, automating call handling and appointment booking.",
+      "Built full-stack web and mobile applications using React, Next.js, Django, and Flutter — from architecture through deployment.",
+      "Designed backend systems and integrations using Firebase, Supabase, and n8n to automate multi-step business workflows.",
+      "Developed custom AI agents using Claude and Gemini APIs for client-facing automation and internal operations.",
+      "Handled end-to-end delivery — requirements gathering, technical design, development, and support — across multiple client projects.",
     ],
   },
 ];
@@ -181,10 +238,8 @@ export const experience: Experience[] = [
 export const education: Education = {
   school: "COMSATS University Islamabad",
   campus: "Sahiwal Campus",
-  degree: "Bachelor's in Computer Science",
-  period: "2023 - 2026",
-  cgpa: "75%",
-  rank: "Top 10% of class",
+  degree: "Bachelor of Applied Science (BASc), Computer Science",
+  period: "2023 - 2027",
   detail: "BS Computer Science student focused on full-stack product development.",
   coursework: ["Django", "React.js", "Node.js", "Flutter", "Full-stack development"],
 };
@@ -192,19 +247,27 @@ export const education: Education = {
 export const skillCategories: SkillCategory[] = [
   {
     title: "Languages",
-    skills: ["Python", "JavaScript", "Dart", "HTML5", "CSS3", "SQL"],
+    skills: ["Python", "JavaScript", "TypeScript", "Dart", "HTML5", "CSS3", "SQL"],
   },
   {
     title: "Frameworks",
-    skills: ["Django", "Node.js", "Express.js", "React.js", "Flutter"],
+    skills: ["Django", "Node.js", "Express.js", "React.js", "Next.js", "NestJS", "Flutter", "React Native"],
+  },
+  {
+    title: "AI & Automation",
+    skills: ["n8n", "Claude API", "Gemini API", "AI Voice Agents"],
   },
   {
     title: "Backend / Realtime",
-    skills: ["REST APIs", "WebSocket", "Firebase", "Electron"],
+    skills: ["REST APIs", "WebSocket", "Firebase", "Supabase", "Apache Kafka", "Redis", "Electron"],
+  },
+  {
+    title: "Payments & Infra",
+    skills: ["Stripe", "Klarna", "Docker", "Google Cloud (GCP)"],
   },
   {
     title: "Databases",
-    skills: ["MySQL", "SQLite", "Firestore"],
+    skills: ["MySQL", "SQLite", "Firestore", "PostgreSQL"],
   },
   {
     title: "Tools & Practices",
@@ -213,8 +276,11 @@ export const skillCategories: SkillCategory[] = [
 ];
 
 export const certifications: string[] = [
+  "n8n Workflow Automation - Complete Course",
   "Flutter & Dart - The Complete Guide - Coursera",
   "Django Web Development - Coursera",
+  "Meta Back-End Developer - Coursera",
+  "React Basics - Meta / Coursera",
 ];
 
 export const languages: string[] = ["English", "Urdu"];
