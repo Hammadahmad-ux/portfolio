@@ -53,13 +53,13 @@ export function Hero() {
           <div>
             <motion.div
               variants={rise}
-              className="inline-flex items-center gap-2.5 rounded-full border border-line bg-white/[0.025] px-3.5 py-1.5"
+              className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-white/[0.025] px-3 py-1.5 sm:gap-2.5 sm:px-3.5"
             >
-              <span className="relative flex h-2 w-2">
+              <span className="relative flex h-2 w-2 flex-none">
                 <span className="absolute inline-flex h-full w-full animate-pulse-soft rounded-full bg-accent" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
               </span>
-              <span className="font-mono text-xs tracking-wide text-muted">
+              <span className="font-mono text-[10px] leading-tight tracking-wide text-muted sm:text-xs">
                 Open for freelance & client projects
               </span>
             </motion.div>
@@ -73,32 +73,32 @@ export function Hero() {
 
             <motion.h1
               variants={rise}
-              className="mt-4 max-w-5xl font-display text-[3.2rem] font-bold leading-[0.96] tracking-tightest text-ink sm:text-6xl md:text-7xl lg:text-8xl"
+              className="mt-4 max-w-5xl font-display text-4xl font-bold leading-[1] tracking-tightest text-ink sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
             >
               {profile.name}
             </motion.h1>
 
             <motion.p
               variants={rise}
-              className="mt-7 max-w-4xl text-balance font-display text-xl font-medium leading-snug tracking-normal text-muted sm:text-2xl"
+              className="mt-7 max-w-4xl text-balance font-display text-lg font-medium leading-snug tracking-normal text-muted sm:text-xl md:text-2xl"
             >
               Building web apps, mobile apps, and AI-powered automation systems that turn ideas into working products.
             </motion.p>
 
             <motion.div
               variants={rise}
-              className="mt-10 flex flex-wrap items-center gap-3"
+              className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
             >
               <a
                 href="#projects"
-                className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-semibold text-black transition-transform duration-300 hover:scale-[1.03]"
+                className="group inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-semibold text-black transition-transform duration-300 hover:scale-[1.03] sm:w-auto"
               >
                 View Projects
                 <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
               <a
                 href="#contact"
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 py-3 text-sm font-medium text-ink transition-colors duration-300 hover:border-white/25 hover:bg-white/[0.03]"
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-line px-5 py-3 text-sm font-medium text-ink transition-colors duration-300 hover:border-white/25 hover:bg-white/[0.03] sm:w-auto"
               >
                 Contact Me
               </a>
@@ -106,13 +106,13 @@ export function Hero() {
                 href={profile.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-accent/35 bg-accent-dim px-5 py-3 text-sm font-semibold text-accent transition-colors duration-300 hover:border-accent/70 hover:bg-accent/20"
+                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-accent/35 bg-accent-dim px-5 py-3 text-sm font-semibold text-accent transition-colors duration-300 hover:border-accent/70 hover:bg-accent/20 sm:w-auto"
               >
                 Download CV
               </a>
             </motion.div>
 
-            <motion.div variants={rise} className="mt-9 flex flex-wrap items-center gap-3">
+            <motion.div variants={rise} className="mt-9 flex flex-wrap items-center justify-center gap-3 sm:justify-start">
               {socials.map((s) => (
                 <a
                   key={s.kind}

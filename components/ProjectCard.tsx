@@ -52,14 +52,14 @@ export function ProjectCard({ project, index, featured = false }: Props) {
             {project.year}
           </span>
         </div>
-        <span className="grid h-10 w-10 place-items-center rounded-full border border-line text-muted transition-all duration-500 group-hover:border-accent/50 group-hover:bg-accent group-hover:text-black">
+        <span className="grid h-11 w-11 flex-none place-items-center rounded-full border border-line text-muted transition-all duration-500 group-hover:border-accent/50 group-hover:bg-accent group-hover:text-black">
           <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </span>
       </div>
 
       <h3
         className={`relative mt-6 font-display font-bold tracking-tight text-ink ${
-          featured ? "text-3xl md:text-4xl" : "text-2xl"
+          featured ? "text-2xl sm:text-3xl md:text-4xl" : "text-xl sm:text-2xl"
         }`}
       >
         {project.title}

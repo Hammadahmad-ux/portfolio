@@ -15,9 +15,9 @@ export function Projects() {
 
         <div className="mt-14">
           <p className="eyebrow !text-faint">Client / Freelance Work</p>
-          <div className="mt-6 grid gap-5 lg:grid-cols-2">
+          <div className="mt-6 grid gap-5 sm:grid-cols-2">
             {clientProjects.map((project, i) => (
-              <div key={project.title} className={i === 0 ? "lg:col-span-2" : ""}>
+              <div key={project.title} className={i === 0 ? "sm:col-span-2" : ""}>
                 <ProjectCard project={project} index={i} featured={i === 0} />
               </div>
             ))}
@@ -26,7 +26,7 @@ export function Projects() {
 
         <div className="mt-20">
           <p className="eyebrow !text-faint">Academic / Personal Projects</p>
-          <div className="mt-6 grid gap-5 lg:grid-cols-2">
+          <div className="mt-6 grid gap-5 sm:grid-cols-2">
             {projects.map((project, i) => (
               <div key={project.title}>
                 <ProjectCard project={project} index={i} />

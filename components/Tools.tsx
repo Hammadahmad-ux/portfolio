@@ -32,12 +32,12 @@ export function Tools() {
       </div>
 
       <div className="shell">
-        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+        <div className="mt-12 grid gap-5 md:grid-cols-2">
           {skillCategories.map((category, index) => (
             <Stagger
               key={category.title}
               className={`rounded-3xl border border-line bg-card p-5 md:p-6 ${
-                index === 4 ? "lg:col-span-2" : ""
+                index === 4 ? "md:col-span-2" : ""
               }`}
             >
               <div className="mb-5 flex items-center justify-between gap-4">

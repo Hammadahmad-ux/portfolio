@@ -95,7 +95,7 @@ export function Nav() {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
-            className="grid h-10 w-10 place-items-center rounded-full border border-line bg-card text-ink transition-colors hover:border-white/20 md:hidden"
+            className="grid h-11 w-11 place-items-center rounded-full border border-line bg-card text-ink transition-colors hover:border-white/20 md:hidden"
           >
             {open ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
           </button>
@@ -121,7 +121,7 @@ export function Nav() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.08 + i * 0.06 }}
-                  className="font-display text-4xl font-bold tracking-tightest text-ink"
+                  className="font-display text-3xl font-bold tracking-tightest text-ink sm:text-4xl"
                 >
                   <span className="mr-3 font-mono text-sm text-faint">
                     0{i + 1}

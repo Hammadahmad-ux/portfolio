@@ -32,7 +32,7 @@ function validate(values: Fields): Errors {
 }
 
 const fieldBase =
-  "w-full rounded-2xl border border-line bg-bg/60 px-4 py-3.5 text-ink placeholder:text-faint outline-none transition-colors duration-300 focus:border-accent/60 focus:bg-bg";
+  "w-full rounded-2xl border border-line bg-bg/60 px-4 py-3.5 text-base text-ink placeholder:text-faint outline-none transition-colors duration-300 focus:border-accent/60 focus:bg-bg";
 
 export function ContactForm() {
   const [values, setValues] = useState<Fields>(empty);
