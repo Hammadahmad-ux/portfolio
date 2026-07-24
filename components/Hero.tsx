@@ -16,7 +16,12 @@ const rise: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } },
 };
 
-const systemSignals = ["Django", "Node.js", "React", "Flutter", "Firebase"];
+const skillGroups = [
+  { label: "Core", heading: "Core Stack", skills: ["Next.js", "React.js", "Node.js"] },
+  { label: "Mobile", heading: "Mobile", skills: ["Flutter", "React Native"] },
+  { label: "AI", heading: "AI & Automation", skills: ["n8n", "Claude API", "Gemini API"] },
+  { label: "Backend", heading: "Backend", skills: ["Firebase", "Supabase"] },
+];
 
 export function Hero() {
   return (
@@ -55,7 +60,7 @@ export function Hero() {
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
               </span>
               <span className="font-mono text-xs tracking-wide text-muted">
-                Seeking a software engineering internship
+                Open for freelance & client projects
               </span>
             </motion.div>
 
@@ -150,18 +155,38 @@ export function Hero() {
                   </div>
                 </div>
 
-                <div className="mt-6 grid gap-3">
-                  {systemSignals.map((signal, index) => (
-                    <motion.div
-                      key={signal}
-                      initial={{ opacity: 0, x: 18 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.45 + index * 0.08, duration: 0.5, ease: EASE }}
-                      className="flex items-center justify-between rounded-2xl border border-line bg-white/[0.025] px-4 py-3"
-                    >
-                      <span className="text-sm font-medium text-ink">{signal}</span>
-                      <span className="h-2 w-2 rounded-full bg-accent" />
-                    </motion.div>
+                <div className="mt-6 space-y-4">
+                  {skillGroups.map((group, groupIndex) => (
+                    <div key={group.label}>
+                      <div className="flex items-center gap-2.5">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-faint">
+                          {group.heading}
+                        </span>
+                        <span className="h-px flex-1 bg-line" />
+                      </div>
+                      <div className="mt-2 grid grid-cols-2 gap-2">
+                        {group.skills.map((skill, index) => (
+                          <motion.div
+                            key={skill}
+                            initial={{ opacity: 0, x: 18 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{
+                              delay: 0.45 + (groupIndex * 3 + index) * 0.06,
+                              duration: 0.5,
+                              ease: EASE,
+                            }}
+                            className="relative rounded-xl border border-line bg-white/[0.025] px-3 py-2"
+                          >
+                            <span className="absolute right-2 top-1.5 font-mono text-[9px] uppercase tracking-wide text-faint">
+                              {group.label}
+                            </span>
+                            <span className="block pr-6 text-[13px] font-medium leading-tight text-ink">
+                              {skill}
+                            </span>
+                          </motion.div>
+                        ))}
+                      </div>
+                    </div>
                   ))}
                 </div>
 
@@ -170,8 +195,8 @@ export function Hero() {
                     Focus
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-muted">
-                    REST APIs, responsive UIs, real-time pipelines, Firebase apps,
-                    and clean architecture projects.
+                    Full-stack web & mobile products, AI voice agents, and workflow
+                    automation — built for real client delivery, not demos.
                   </p>
                 </div>
               </div>
