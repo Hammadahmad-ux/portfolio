@@ -17,11 +17,14 @@ export type Stat =
   | { kind: "count"; to: number; suffix?: string; label: string }
   | { kind: "text"; big: string; label: string };
 
+export type StoreLink = { label: string; href: string };
+
 export type Project = {
   title: string;
   year: string;
   href?: string;
   image?: string;
+  storeLinks?: StoreLink[];
   description: string;
   stack: string[];
   highlights: string[];
@@ -114,10 +117,19 @@ export const clientProjects: Project[] = [
   {
     title: "Tourch - Reliable Rides (Ride-Hailing Platform)",
     year: "2026",
-    href: "https://tourchgo.com/",
     image: "/portfolio-images/tourchgo-ride-sharing.png",
+    storeLinks: [
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/us/app/tourch-reliable-rides/id6772714557",
+      },
+      {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.tourchgo.rides",
+      },
+    ],
     description:
-      "Developed this scalable ride-hailing platform for a USA-based client, delivering a seamless experience for instant bookings, scheduled rides, and rider rewards. Deployed using Docker, Redis, and Google Cloud (GCP) for high performance and scalability, with Stripe integrated for secure cashless payments — a reliable, production-ready transportation solution. Live on the App Store & Google Play — US market (Houston & Dallas). Built for the US market — open the site with a US VPN for the best experience.",
+      "Developed this scalable ride-hailing platform for a USA-based client, delivering a seamless experience for instant bookings, scheduled rides, and rider rewards. Deployed using Docker, Redis, and Google Cloud (GCP) for high performance and scalability, with Stripe integrated for secure cashless payments — a reliable, production-ready transportation solution. Live on the App Store & Google Play — US market (Houston & Dallas).",
     stack: ["React Native", "NestJS", "Docker", "Redis", "Google Cloud", "Stripe"],
     highlights: [
       "Rider, driver, and admin apps",
@@ -126,7 +138,6 @@ export const clientProjects: Project[] = [
       "Safety Center with trip PIN and emergency contacts",
       "Docker + Redis + GCP deployment",
       "Live on App Store & Google Play (Houston & Dallas)",
-      "Built for the US market — use a US VPN to open the site",
     ],
   },
   {

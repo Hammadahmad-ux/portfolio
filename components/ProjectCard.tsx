@@ -82,6 +82,24 @@ export function ProjectCard({ project, index, featured = false }: Props) {
         ))}
       </ul>
 
+      {project.storeLinks && (
+        <div className="relative mt-6 flex flex-wrap gap-3">
+          {project.storeLinks.map((store) => (
+            <a
+              key={store.label}
+              href={store.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="group/store inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-ink transition-colors duration-300 hover:border-accent/50 hover:bg-accent-dim hover:text-accent"
+            >
+              {store.label}
+              <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover/store:translate-x-0.5 group-hover/store:-translate-y-0.5" />
+            </a>
+          ))}
+        </div>
+      )}
+
       <div className="relative mt-auto flex flex-wrap gap-2 pt-6">
         {project.stack.map((tech) => (
           <span key={tech} className="chip group-hover:border-white/15">
