@@ -189,6 +189,54 @@ export const clientProjects: Project[] = [
   },
 ];
 
+export const automationProjects: Project[] = [
+  {
+    title: "WhatsApp AI Agent",
+    year: "2025",
+    image: "/portfolio-images/whatsapp-ai-agent.png",
+    description:
+      "Built an AI-powered WhatsApp automation agent that handles customer conversations end-to-end — answering questions instantly, qualifying leads, booking appointments, and syncing with a CRM for human handoff when needed. Runs 24/7, automating what would otherwise be manual customer support and lead capture.",
+    stack: ["n8n", "WhatsApp Business API", "CRM Integration", "AI Automation"],
+    highlights: [
+      "Instant AI-powered customer conversations",
+      "Automated lead qualification",
+      "Appointment booking via WhatsApp",
+      "CRM sync with human handoff",
+      "Runs 24/7",
+    ],
+  },
+  {
+    title: "Home Services AI Dispatcher",
+    year: "2025",
+    image: "/portfolio-images/home-services-ai-dispatcher.png",
+    description:
+      "An AI-powered dispatch system for home service businesses (plumbing, electrical, HVAC). Answers incoming calls and messages, qualifies service requests, finds the best available time slot, books the job, and assigns the right technician automatically — with instant CRM alerts to the team. Built with n8n, Supabase, and voice AI, designed modularly so the same system configures for different service industries without changing core logic.",
+    stack: ["n8n", "Supabase", "Voice AI", "Workflow Automation"],
+    highlights: [
+      "Answers calls and messages automatically",
+      "Qualifies service requests",
+      "Automated scheduling and technician assignment",
+      "Instant CRM alerts to the team",
+      "Modular across service industries",
+    ],
+  },
+  {
+    title: "Real Estate Speed-to-Lead / CRM Dashboard",
+    year: "2025",
+    image: "/portfolio-images/real-estate-speed-to-lead-crm.png",
+    description:
+      "A lead management system built for a real estate client — captures leads instantly from multiple channels (website, Facebook, Zillow, Instagram), tracks response time in real time, and automates follow-ups to convert leads faster. Reduced average speed-to-lead response time significantly and gave the team a live view of every lead from capture to closing.",
+    stack: ["n8n", "CRM Automation", "Lead Management", "Real-Time Analytics"],
+    highlights: [
+      "Multi-channel lead capture",
+      "Real-time response tracking",
+      "Automated follow-up sequences",
+      "Reduced speed-to-lead response time",
+      "Live lead-to-close dashboard",
+    ],
+  },
+];
+
 export const projects: Project[] = [
   {
     title: "NutriPak - AI-Powered Nutrition & Diet Platform",

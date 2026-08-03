@@ -1,4 +1,4 @@
-import { clientProjects, projects } from "@/lib/data";
+import { automationProjects, clientProjects, projects } from "@/lib/data";
 import { ProjectCard } from "./ProjectCard";
 import { SectionHeading } from "./SectionHeading";
 
@@ -19,6 +19,17 @@ export function Projects() {
             {clientProjects.map((project, i) => (
               <div key={project.title} className={i === 0 ? "sm:col-span-2" : ""}>
                 <ProjectCard project={project} index={i} featured={i === 0} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20">
+          <p className="eyebrow !text-faint">AI Automation & Workflows</p>
+          <div className="mt-6 grid gap-5 sm:grid-cols-2">
+            {automationProjects.map((project, i) => (
+              <div key={project.title}>
+                <ProjectCard project={project} index={i} />
               </div>
             ))}
           </div>
