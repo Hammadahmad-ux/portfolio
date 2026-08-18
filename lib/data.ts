@@ -187,6 +187,21 @@ export const clientProjects: Project[] = [
       "Role-based admin dashboard",
     ],
   },
+  {
+    title: "Onyx Barbers - Barbershop Website",
+    year: "2026",
+    href: "https://onyx-barbers-two.vercel.app/",
+    image: "/portfolio-images/onyx-barbers-thumbnail.webp",
+    description:
+      "Premium barbershop website built around bookings, services, gallery browsing, and a minimal editorial visual identity.",
+    stack: ["Wix Studio", "Responsive Design", "Booking UX"],
+    highlights: [
+      "Booking-first navigation",
+      "Services and gallery experience",
+      "Editorial black-and-white visual system",
+      "Responsive layout",
+    ],
+  },
 ];
 
 export const automationProjects: Project[] = [
