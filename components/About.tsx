@@ -24,21 +24,21 @@ export function About() {
         <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
           <div>
             <Reveal>
-              <div className="relative mx-auto mb-8 h-[380px] w-full max-w-[500px] sm:h-[460px] lg:mb-10 lg:h-[500px] xl:h-[540px]">
+              <div className="relative mx-auto mb-8 h-[380px] w-full max-w-[500px] overflow-hidden rounded-[2rem] border border-white/10 bg-card shadow-[0_32px_90px_-55px_rgba(200,241,78,0.38)] sm:h-[460px] lg:mb-10 lg:h-[500px] xl:h-[540px]">
                 <div
                   aria-hidden
-                  className="absolute inset-x-[8%] bottom-[5%] top-[12%] rounded-full bg-[radial-gradient(circle_at_50%_55%,rgba(200,241,78,0.13),rgba(200,241,78,0.025)_52%,transparent_72%)] blur-2xl"
+                  className="absolute inset-0 z-20 bg-gradient-to-t from-bg/35 via-transparent to-transparent"
                 />
                 <div
                   aria-hidden
-                  className="absolute inset-x-[13%] bottom-3 h-px bg-gradient-to-r from-transparent via-accent/45 to-transparent"
+                  className="absolute inset-x-0 bottom-0 z-30 h-px bg-gradient-to-r from-transparent via-accent/60 to-transparent"
                 />
                 <Image
-                  src="/portfolio-images/profile.png"
+                  src="/portfolio-images/profile-about-dark.webp"
                   alt="Portrait of Hammad Ahmad"
                   fill
                   sizes="(min-width: 1280px) 500px, (min-width: 1024px) 44vw, (min-width: 640px) 500px, 92vw"
-                  className="relative z-10 object-contain object-bottom drop-shadow-[0_28px_45px_rgba(0,0,0,0.45)]"
+                  className="z-10 object-cover object-center"
                 />
               </div>
             </Reveal>
